@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A verified statutory directory of Official Authorities of Pakistan. Compiled by Siddique Humayun.">
+  <meta name="author" content="Siddique Humayun">
+  <meta name="theme-color" content="#0B5D46">
+  <title>Official Authorities of Pakistan · Compiled by Siddique Humayun</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B5D46'/%3E%3Cpath d='M8 22V10h4.2c3.4 0 5.4 1.8 5.4 4.6 0 2.9-2 4.6-5.4 4.6H11.2V22H8zm3.2-5.4h.9c1.5 0 2.3-.7 2.3-1.9s-.8-1.9-2.3-1.9h-.9v3.8zM20.2 22l4.4-12h3.2L23.4 22h-3.2z' fill='%23FAFAF7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("pk-auth-theme");
+        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">Skip to directory</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="masthead-copy">
+        <p class="kicker">Statutory register<br class="kicker-break"> Islamic Republic of Pakistan</p>
+        <h1>Official Authorities of Pakistan</h1>
+        <p class="hero-sub">A verified directory of federal, provincial, and territorial bodies titled Authority.</p>
+        <p class="credit">Compiled by Siddique Humayun</p>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark theme">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-label">Theme</span>
+      </button>
+    </div>
+  </header>
+
+  <aside class="notice" role="note">
+    <div class="wrap">
+      <p><strong>Disclaimer:</strong> No responsibility is assumed for any incorrect, outdated, or incomplete information. Please do your own independent confirmations from official government sources.</p>
+    </div>
+  </aside>
+
+  <main>
+    <section class="wrap kpi-section" aria-labelledby="kpi-heading">
+      <h2 id="kpi-heading" class="visually-hidden">Register totals</h2>
+      <div class="kpi-strip" id="kpi-strip">
+        <article class="kpi">
+          <p class="kpi-label">Total Verified Authorities</p>
+          <p class="kpi-value" id="kpi-total">—</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">Federal Authorities</p>
+          <p class="kpi-value" id="kpi-federal">—</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">Provincial &amp; Territorial</p>
+          <p class="kpi-value" id="kpi-provincial">—</p>
+        </article>
+        <article class="kpi">
+          <p class="kpi-label">New Wave (2023–2026)</p>
+          <p class="kpi-value" id="kpi-recent">—</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap charts-section" aria-labelledby="charts-heading">
+      <div class="section-head">
+        <p class="kicker">Composition</p>
+        <h2 id="charts-heading">How the register is distributed</h2>
+        <p class="section-lead">Select a bar to filter the directory by that jurisdiction or sector.</p>
+      </div>
+      <div class="charts-grid">
+        <figure class="chart-card">
+          <figcaption>Breakdown by Jurisdiction</figcaption>
+          <div class="chart" id="chart-jurisdiction" role="list"></div>
+        </figure>
+        <figure class="chart-card">
+          <figcaption>Breakdown by Sector</figcaption>
+          <div class="chart" id="chart-sector" role="list"></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap spotlight" id="legislative-wave" aria-labelledby="wave-heading">
+      <div class="section-head">
+        <p class="kicker">Federal statute book</p>
+        <h2 id="wave-heading">2025–2026 Legislative Wave</h2>
+        <p class="section-lead">The newest federal authorities on this register, including bodies approved or laid before Parliament in late 2026.</p>
+      </div>
+      <div class="distinction" role="note">
+        <p class="distinction-label">Do not conflate these two bodies</p>
+        <div class="distinction-grid">
+          <article>
+            <p class="badge">RERA</p>
+            <h3>Islamabad Real Estate Regulatory Authority</h3>
+            <p>Established under the 2020 Act. Regulates real estate projects and agents in the Islamabad Capital Territory.</p>
+          </article>
+          <article>
+            <p class="badge badge-gold">FGREMA</p>
+            <h3>Federal Government Real Estate Management Authority</h3>
+            <p>Approved 26 Dec 2026. Manages federal government land and buildings. A separate statutory body from RERA.</p>
+          </article>
+        </div>
+      </div>
+      <div class="wave-grid" id="wave-grid"></div>
+    </section>
+
+    <section class="wrap directory-section" id="directory" aria-labelledby="directory-heading">
+      <div class="section-head">
+        <p class="kicker">The directory</p>
+        <h2 id="directory-heading">Browse verified authorities</h2>
+        <p class="section-lead" id="results-summary">Loading the register…</p>
+      </div>
+
+      <div class="filters" id="filters">
+        <label class="search-field">
+          <span class="visually-hidden">Search authorities</span>
+          <input type="search" id="search" placeholder="Search acronym, name, sector, or mandate" autocomplete="off" enterkeyhint="search">
+        </label>
+
+        <div class="pill-row" role="group" aria-label="Filter by jurisdiction" id="jurisdiction-pills"></div>
+
+        <div class="filter-controls">
+          <label class="select-field">
+            <span>Sector</span>
+            <select id="sector-filter">
+              <option value="all">All sectors</option>
+              <option value="Regulatory">Regulatory</option>
+              <option value="Development &amp; Urban">Development &amp; Urban</option>
+              <option value="Infrastructure &amp; Utilities">Infrastructure &amp; Utilities</option>
+              <option value="Revenue &amp; Trade">Revenue &amp; Trade</option>
+              <option value="Food &amp; Agriculture">Food &amp; Agriculture</option>
+              <option value="Health &amp; Education">Health &amp; Education</option>
+              <option value="Security &amp; Disaster">Security &amp; Disaster</option>
+              <option value="Social &amp; Heritage">Social &amp; Heritage</option>
+            </select>
+          </label>
+
+          <label class="toggle-field">
+            <input type="checkbox" id="recent-toggle">
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span>Only 2023–2026 Additions</span>
+          </label>
+
+          <div class="view-switch" role="group" aria-label="Directory view">
+            <button type="button" class="view-btn" id="view-table" aria-pressed="true">Table</button>
+            <button type="button" class="view-btn" id="view-cards" aria-pressed="false">Cards</button>
+          </div>
+
+          <button type="button" class="reset-btn" id="reset-filters" hidden>Reset filters</button>
+        </div>
+      </div>
+
+      <div class="table-wrap" id="table-view">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Acronym</th>
+              <th scope="col">Authority</th>
+              <th scope="col">Jurisdiction</th>
+              <th scope="col">Sector</th>
+              <th scope="col">Mandate</th>
+            </tr>
+          </thead>
+          <tbody id="table-body"></tbody>
+        </table>
+      </div>
+
+      <div class="card-grid" id="card-view" hidden></div>
+      <p class="empty-state" id="empty-state" hidden>No authorities match these filters. Reset filters to restore the full register.</p>
+    </section>
+
+    <section class="wrap scope-section" aria-labelledby="scope-heading">
+      <div class="section-head">
+        <p class="kicker">Compilation notes</p>
+        <h2 id="scope-heading">Scope of this register</h2>
+      </div>
+      <div class="scope-note">
+        <p>This directory lists verified statutory bodies whose official title is <em>Authority</em>. Commissions, Boards, and Banks are excluded because they are not titled “Authority”, including SECP, CCP, ECP, FBR, SBP, FAB, the Sindh Revenue Board, and provincial Healthcare Commissions.</p>
+        <p>Repealed Punjab statutes are excluded. During compilation, the Sindh Laws and KP Code portals had partial downtime, so coverage of those jurisdictions is limited to entries that could be confirmed.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="credit">Compiled by Siddique Humayun</p>
+      <p class="footer-disclaimer"><strong>Disclaimer:</strong> No responsibility is assumed for any incorrect, outdated, or incomplete information. Please do your own independent confirmations from official government sources.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
